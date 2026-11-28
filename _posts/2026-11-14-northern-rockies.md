@@ -1,6 +1,6 @@
 ---
 title: Northern Rockies in 3 States
-tags: [northern-rockies, montana, wyoming, idaho, road-trip, hiking, running, pickleball, remote-work]
+tags: [northern-rockies, montana, wyoming, idaho, road-trip, hiking, running, remote-work]
 style: fill
 color: success
 description: A Work-Friendly Road Trip Through Glacier, Yellowstone, the Tetons, and the Sawtooths
@@ -9,7 +9,7 @@ description: A Work-Friendly Road Trip Through Glacier, Yellowstone, the Tetons,
 
 If you only have **3 to 4 PTO days** to spare in a workweek, the Northern Rockies might sound too big to tackle in one go. Between Glacier National Park, Yellowstone, Grand Teton, and Idaho's Sawtooth Mountains, it is easy to assume you need two full weeks completely off the grid.
 
-With a little smart pacing, though, you can cover **3 states and 1,143 miles** of the best alpine scenery in North America in a single 9-day stretch, while still getting your trail runs, pickleball games, and focused remote workdays in. Here is our blueprint for **Trip 3 of 3: Northern Rockies with Joy**.
+With a little smart pacing, though, you can cover **3 states and 1,143 miles** of the best alpine scenery in North America in a single 9-day stretch, while still getting your trail runs, and focused remote workdays in.
 
 ![Oxbow Bend outlook in Grand Teton National Park over the Snake River toward Mount Moran](https://commons.wikimedia.org/wiki/Special:FilePath/Oxbow_Bend_outlook_in_the_Grand_Teton_National_Park.jpg?width=1280)
 
@@ -30,16 +30,15 @@ The Northern Rockies are famously sparse when it comes to cell service inside th
 
 On this route, your two ideal work hubs are:
 
-1. **Bozeman, MT (Tuesday):** A vibrant college and mountain town with reliable coffee-shop Wi-Fi, coworking day passes, Bridger Mountain trailheads minutes from downtown, and 7 dedicated outdoor pickleball courts.
-2. **Jackson, WY (Thursday):** A world-class basecamp right outside Grand Teton National Park with solid downtown cafes, coworking options, and lighted public pickleball courts. *(Want to use 4 PTO days instead of 3? Take Thursday off so you and Joy can spend a completely unplugged day in the Tetons.)*
+1. **Bozeman, MT (Tuesday):** A vibrant college and mountain town with reliable coffee-shop Wi-Fi, coworking day passes, Bridger Mountain trailheads minutes from downtown.
+2. **Jackson, WY (Thursday):** A world-class basecamp right outside Grand Teton National Park with solid downtown cafes, coworking options. *(Want to use 4 PTO days instead of 3? Take Thursday off so you and Joy can spend a completely unplugged day in the Tetons.)*
 
 ## Day-by-Day Itinerary
 
-### Day 1 (Saturday, Weekend): Kalispell Arrival, Whitefish Pickleball, and West Glacier
+### Day 1 (Saturday, Weekend): Kalispell Arrival, Whitefish, and West Glacier
 
 * **Driving:** ~45 minutes (FCA to Whitefish and West Glacier, MT)
 * **The Move:** Land at **Glacier Park International Airport (FCA)**, pick up the rental car, and make the quick 20-minute drive to **Whitefish** to shake off the flight.
-* **Pickleball Stop:** Get a few warm-up games in at **Memorial Park** or **Smith Fields** (dedicated outdoor courts with permanent nets).
 * **Afternoon:** Continue into **Glacier National Park** (base in West Glacier or Apgar Village) and stretch your legs with an easy sunset run along Lake McDonald.
 
 ### Day 2 (Sunday, Weekend): Going-to-the-Sun Road in Glacier National Park (MT)
@@ -52,7 +51,7 @@ On this route, your two ideal work hubs are:
 
 * **Driving:** ~4 hours 30 minutes (West Glacier to Bozeman, MT)
 * **The Move:** Cruise south through Montana's scenic valleys, stopping along Flathead Lake or in Missoula for lunch and coffee.
-* **Late Afternoon Pickleball:** Roll into **Bozeman** and head straight to **Bogert Park** (7 dedicated free outdoor courts, open seasonally May through October) or **Southside Park** for some doubles with Joy.
+* **Late Afternoon:** Roll into **Bozeman** and head straight to **Bogert Park**.
 * **Evening:** Stroll Main Street and grab dinner downtown.
 
 ### Day 4 (Tuesday, Remote Work Day 1): Bozeman Trails, Coffee, and Drive to Yellowstone
@@ -73,7 +72,7 @@ On this route, your two ideal work hubs are:
 * **Driving:** ~30 minutes each way (Jackson to Jenny Lake)
 * **6:30 AM, Sunrise Hike or Trail Run:** Beat the crowds to **Jenny Lake** in **Grand Teton National Park**. Hike or run around the lake (or catch the early shuttle boat) up to **Hidden Falls**, **Inspiration Point**, and into **Cascade Canyon** for towering granite walls and moose sightings.
 * **9:30 AM to 4:30 PM, Work Block:** Head back into downtown Jackson and work from **Snake River Roasting Co.**, **Inversion Cafe**, **Persephone Bakery**, or the quiet **Teton County Library**. Need a private phone booth for calls? **The Cowork Space** right off Town Square offers day passes.
-* **5:00 PM, Pickleball and Dinner:** Wrap up the workday with golden-hour games at **Miller Park** (6 free, lighted outdoor courts right in downtown Jackson), followed by a great dinner in town.
+* **5:00 PM, Dinner:** Wrap up the workday with golden-hour walk at **Miller Park**, followed by a great dinner in town.
 
 ### Day 7 (Friday, PTO Day 3): Teton Pass to Stanley and the Sawtooths (ID)
 
@@ -86,7 +85,6 @@ On this route, your two ideal work hubs are:
 * **Driving:** ~3 hours (Stanley to Boise, ID, along the Payette River)
 * **Morning Trail Session:** Get one last alpine fix with a morning trail run or hike at **Fishhook Creek** (flat and scenic) or a longer push up toward **Sawtooth Lake**.
 * **Afternoon:** Enjoy the gorgeous 3-hour drive along the Payette River corridor (Highway 21 or Highway 55) down into **Boise, ID**.
-* **Late Afternoon Pickleball:** Hit **Hobble Creek Park** (12 free dedicated outdoor courts with lively open play) or **Manitou Park** (6 outdoor courts) before grabbing dinner in downtown Boise or the North End.
 
 ### Day 9 (Sunday, Weekend): Boise Greenbelt Run and Flight Home
 
@@ -111,5 +109,4 @@ Depending on whether you prefer peak summer wildflowers or crisp early-fall foli
 ## Quick Packing Checklist for the Northern Rockies Hybrid
 
 * **Work Kit:** Laptop, charger, noise-canceling headphones, and a mobile hotspot (handy for Stanley and stretches between towns, though Bozeman, Jackson, and Boise all have fast Wi-Fi).
-* **Court Kit:** Two paddles, outdoor pickleballs, court shoes, and sunglasses for bright high-altitude play.
 * **Trail and Hot Springs Kit:** Trail runners, hydration vest, **bear spray** (buy or rent locally upon landing in Kalispell since you cannot fly with it; essential for Glacier, Yellowstone, and Grand Teton), swimsuit and quick-dry towel for Stanley hot springs, and warm layers for chilly mountain mornings.

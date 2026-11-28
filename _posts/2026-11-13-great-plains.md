@@ -7,9 +7,7 @@ style: fill
 ---
 
 
-Crossing the Great Plains into the American Southwest is one of the most underrated road trips in the country—badlands, bison herds, chalk spires, high-desert singletrack, and wide-open skies. The challenge? Covering **7 states and 2,025 miles** usually feels impossible when you work a demanding job and only want to take **3 to 4 PTO days per week**.
-
-Here is our blueprint for **Trip 2 of 3: Great Plains to Albuquerque with Ravi**, timed for **late May to June 2027** to catch green prairies, bison calving season, and early-summer Southwest markets and concerts—while staying comfortably within **3 to 4 PTO days**.
+Crossing the Great Plains into the American Southwest is one of the most underrated road trips in the country—badlands, bison herds, chalk spires, high-desert singletrack, and wide-open skies. The challenge? Covering **7 states and 2,025 miles** usually feels impossible when you work a demanding job and only want to take **3 to 4 PTO days per week**, right Ravi?
 
 ![Albuquerque International Balloon Fiesta](https://commons.wikimedia.org/wiki/Special:FilePath/Albuquerque_Balloon_Fiesta.jpg)
 
@@ -17,8 +15,6 @@ Here is our blueprint for **Trip 2 of 3: Great Plains to Albuquerque with Ravi**
 
 ## Trip Snapshot
 
-* **States Covered (7):** Minnesota, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, New Mexico
-* **Best Window:** Late May to June 2027 (emerald-green prairies, bison calving season in the Dakotas, snow-free Black Hills trails, and early-summer events in Santa Fe & Albuquerque)
 * **Ideal Length:** 9 to 10 days (Saturday to Sunday or Monday)
 * **PTO Required:** **3 to 4 days** (or **2 to 3 days** if anchored around Memorial Day on May 31, 2027) with 1–2 remote workdays in Santa Fe / Albuquerque
 * **Flights:** Fly into **Minneapolis–Saint Paul (MSP)**, fly home from **Albuquerque (ABQ)**
@@ -35,33 +31,33 @@ The Great Plains corridor has long stretches of wide-open prairie where cell ser
 
 ### Day 1 (Saturday, Weekend 1): Twin Cities Pickleball & West on I-94
 
-* **Driving:** ~6.5 to 7.5 hours (MSP $\rightarrow$ Bismarck or Medora, ND)
+* **Driving:** ~6.5 to 7.5 hours (MSP → Bismarck or Medora, ND)
 * **The Move:** Land early at **Minneapolis–Saint Paul (MSP)** *(pro tip: fly in Friday evening after work to get a huge jump on Saturday)*.
 * **Run & Pickleball:** Before the long haul west, squeeze in a morning shakeout run around Lake Nokomis or Minnehaha Falls and grab a few games at **Lake Nokomis Community Center** (6 dedicated outdoor courts) or **Lone Lake Park** in Minnetonka (known for active morning drop-in play).
 * **Afternoon:** Point the rental car west on I-94 across Minnesota and North Dakota, settling in Bismarck or Medora for the night.
 
 ### Day 2 (Sunday, Weekend 1): Theodore Roosevelt NP (ND) to Badlands NP (SD)
 
-* **Driving:** ~5.5 hours total (Medora $\rightarrow$ Badlands NP $\rightarrow$ Rapid City/Custer, SD)
+* **Driving:** ~5.5 hours total (Medora → Badlands NP → Rapid City/Custer, SD)
 * **Morning in North Dakota:** Start early in **Theodore Roosevelt National Park (South Unit)**. Run or hike the **Wind Canyon Trail** and **Caprock Coulee** for dramatic badlands buttes, green spring prairie overlooks, and wild bison herds with newborn calves.
 * **Afternoon in South Dakota:** Drive 4 hours south to **Badlands National Park** (244,000 acres of eroded spires and layered canyons). Tackle the **Notch Trail** (complete with its famous log ladder) and watch golden hour light up the overlooks before making the 1.5-hour hop to **Rapid City or Custer** for the night.
 
 ### Day 3 (Monday, PTO Day 1): Black Hills, Black Elk Peak & Custer State Park (SD)
 
-* **Driving:** ~2.5 hours late afternoon (Custer State Park $\rightarrow$ Scottsbluff, NE)
+* **Driving:** ~2.5 hours late afternoon (Custer State Park → Scottsbluff, NE)
 * **Morning Summit Run/Hike:** Lace up for **Black Elk Peak** (7.1-mile loop to the highest point in South Dakota at 7,242 feet) or the rocky **Cathedral Spires Trail**, then cruise the **Wildlife Loop Road** to spot spring bison calves, pronghorn, and burros.
 * **Midday Pickleball:** Stop in Rapid City for games at **Wilson Park** (6 free outdoor courts) or indoor drop-in play at **Pickleball Center Black Hills**.
 * **Evening:** Drive south into western Nebraska and overnight in **Scottsbluff**.
 
 ### Day 4 (Tuesday, PTO Day 2): Scotts Bluff (NE) to Monument Rocks (KS)
 
-* **Driving:** ~6 hours total (Scottsbluff $\rightarrow$ Monument Rocks $\rightarrow$ Garden City, KS)
+* **Driving:** ~6 hours total (Scottsbluff → Monument Rocks → Garden City, KS)
 * **Morning Run:** Hit the **Saddle Rock Trail** at **Scotts Bluff National Monument** (3.2 miles round-trip) for steep switchbacks, tunnels, and sweeping views over the historic Oregon Trail corridor.
 * **Afternoon Prairie Detour:** Head straight south into western Kansas to stop at **Monument Rocks**—towering, 70-foot-tall chalk formations rising straight out of the prairie. Stretch your legs among the spires before continuing ~1.5 hours south to **Garden City, KS** for the night.
 
 ### Day 5 (Wednesday, PTO Day 3): Oklahoma Panhandle to Santa Fe (NM)
 
-* **Driving:** ~6.5 hours total (Garden City $\rightarrow$ Black Mesa State Park, OK $\rightarrow$ Santa Fe, NM)
+* **Driving:** ~6.5 hours total (Garden City → Black Mesa State Park, OK → Santa Fe, NM)
 * **Midday Trail Break:** Cross into the remote Oklahoma Panhandle for **Black Mesa State Park**. Run or hike the **Black Mesa Trail** (8.4 miles round-trip to Oklahoma's highest point at 4,973 feet) where the Great Plains meet the Rocky Mountain foothills.
 * **Evening:** Continue 4 hours southwest into New Mexico and settle into **Santa Fe** for a well-earned green chile dinner.
 
@@ -74,7 +70,7 @@ The Great Plains corridor has long stretches of wide-open prairie where cell ser
 
 ### Day 7 (Friday, Remote Work Day 2 *or* PTO Day 4): Santa Fe to Albuquerque (NM)
 
-* **Driving:** ~1 hour (Santa Fe $\rightarrow$ Albuquerque, NM)
+* **Driving:** ~1 hour (Santa Fe → Albuquerque, NM)
 * **Morning Hike:** Knock out a brisk sunrise climb up **Atalaya Mountain** in Santa Fe (or sleep in and stroll the historic Plaza).
 * **Work Block:** Work the morning from Santa Fe, make the easy 1-hour drive down I-25 to **Albuquerque** over lunch, and wrap up your afternoon calls at **Little Bear Coffee** (Nob Hill) or **Zendo Coffee** (Downtown).
 * **Evening Pickleball:** Head straight to **Manzano Mesa Park**—a pickleball paradise boasting **30+ dedicated outdoor courts** and lively paddles-up open play rotations.

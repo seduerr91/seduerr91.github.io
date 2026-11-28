@@ -1,28 +1,15 @@
 ---
 title: South & Appalachia in 8 States
-tags: [south, appalachia, road-trip, hiking, running, pickleball, remote-work]
+tags: [south, appalachia, road-trip, hiking, running, pickleball, remote-work, travel]
 description: A Work-Friendly Road Trip for Hikers, Runners, and Pickleballers
 color: success
 style: fill
 ---
 
-If you love trail running, sandstone gorges, and getting a few games of pickleball in on the road—but your calendar only lets you step away for **3 to 4 PTO days a week**—you don't have to settle for a short weekend loop. With a little strategic pacing, you can cover **8 states, 1,526 miles, and some of the best trails in the Ozarks and Appalachians** in a single 9-day stretch without blowing through your vacation balance.
-
-Here is our blueprint for **Trip 1 of 3: South & Appalachia with Edberg**, built to balance big trail days, court time, and reliable Wi-Fi for remote work.
+Edberg, if you love trail running, sandstone gorges, and getting a few games of pickleball in on the road—but your calendar only lets you step away for **3 to 4 PTO days a week**—you don't have to settle for a short weekend loop. With a little strategic pacing, you can cover **8 states, 1,526 miles, and some of the best trails in the Ozarks and Appalachians** in a single 9-day stretch without blowing through your vacation balance.
 
 ![The New River Gorge Bridge surrounded by peak autumn foliage in West Virginia](https://commons.wikimedia.org/wiki/Special:FilePath/New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg?width=1280)
 *Photo: ["New River Bridge (New River Gorge National Park)"](https://commons.wikimedia.org/wiki/File:New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg) by [Andrew Parlette](https://www.flickr.com/people/aparlette/), licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons.*
-
-## Trip Snapshot
-
-* **States Covered (8):** Mississippi, Arkansas, Missouri, Indiana, Kentucky, Ohio, West Virginia, Pennsylvania
-* **Best Window:** May to June 2027 (lush green canopies, full rhododendron blooms in the Appalachians, long daylight hours, and great outdoor pickleball weather)
-* **Ideal Length:** 9 days (Saturday to Sunday)
-* **PTO Required:** **3 days** (working remotely Tuesday & Friday) or **4 days** (working remotely Tuesday only)
-* **Flights:** Fly into **Memphis (MEM)**, fly home from **Pittsburgh (PIT)**
-* **Total Driving:** ~1,526 miles (~26 hours 46 minutes total; ~$14.02 in tolls), capped at roughly 3 to 4.5 hours on driving days
-
----
 
 ## The 3–4 PTO Day "Workcation" Formula
 
@@ -37,35 +24,35 @@ On this route, your two best remote-work hubs are:
 ## Day-by-Day Itinerary
 
 ### Day 1 (Saturday, Weekend): Memphis, Mississippi Pickleball & the Ozarks
-* **Driving:** ~4 hours total (MEM $\rightarrow$ Southaven, MS $\rightarrow$ Buffalo National River, AR)
+* **Driving:** ~4 hours total (MEM → Southaven, MS → Buffalo National River, AR)
 * **The Move:** Land early at Memphis International Airport (MEM), grab the rental car, and make a quick 15-minute hop south across the state line into **Southaven, MS** to check off State #1.
 * **Pickleball Stop:** Shake off the flight with morning games at **Bangers Pickleball** (4 indoor and 6 outdoor pro-grade courts with online nonmember booking) or the public outdoor courts at **Snowden Grove Tennis Complex**.
 * **Afternoon:** Drive west into Arkansas toward the **Buffalo National River** (base near Ponca or Jasper). Finish the day with an easy sunset shakeout jog along the river valley.
 
 ### Day 2 (Sunday, Weekend): Buffalo National River (AR) to the Missouri Ozarks
-* **Driving:** ~3 hours 45 minutes (Buffalo National River $\rightarrow$ Johnson's Shut-Ins State Park, MO)
+* **Driving:** ~3 hours 45 minutes (Buffalo National River → Johnson's Shut-Ins State Park, MO)
 * **Morning Hike & Run:** Beat the crowds with a sunrise hike to **Hawksbill Crag (Whitaker Point)**—one of the most iconic bluff overlooks in the Ozarks—followed by a scenic trail run on a stretch of the **Buffalo River Trail**.
 * **Afternoon:** Drive northeast into Missouri to settle near **Johnson's Shut-Ins State Park** for the night.
 
 ### Day 3 (Monday, PTO Day 1): Johnson's Shut-Ins (MO) to Bloomington (IN)
-* **Driving:** ~4 hours 15 minutes (Johnson's Shut-Ins $\rightarrow$ Bloomington, IN)
+* **Driving:** ~4 hours 15 minutes (Johnson's Shut-Ins → Bloomington, IN)
 * **Morning Trail Session:** Spend the morning exploring the rugged Ozark trails and rocky river cascades of **Johnson's Shut-Ins State Park**. The Shut-Ins Trail and Scour Trail offer rocky, technical footing that makes for a great morning hike or trail run.
 * **Evening in Bloomington:** Drive east into southern Indiana and check in at **Bloomington**. Stretch your legs with late-afternoon outdoor pickleball at **Switchyard Park** (4 free courts) or **RCA Community Park** (6 free courts).
 
 ### Day 4 (Tuesday, Remote Work Day 1): Brown County Singletrack & Coffee-Shop Wi-Fi
-* **Driving:** ~2 hours 45 minutes (Bloomington $\rightarrow$ Lexington, KY, after work)
+* **Driving:** ~2 hours 45 minutes (Bloomington → Lexington, KY, after work)
 * **6:30 AM, Dawn Patrol Run:** Drive 20 minutes east to **Brown County State Park** for a crisp morning trail run through rolling, wooded singletrack under full green canopy.
 * **9:00 AM – 4:30 PM, Work Block:** Set up camp in Bloomington at **Hopscotch Coffee** or **Soma Coffeehouse** (or your hotel/Airbnb) for a focused workday.
 * **5:00 PM, Pickleball & Evening Hop:** If you have energy left, drop in for free indoor open play at **The Warehouse** (open play runs 3:00–7:00 PM weekdays) before making the evening drive to **Lexington, KY** so you're positioned right outside the Red River Gorge for Wednesday morning.
 
 ### Day 5 (Wednesday, PTO Day 2): Red River Gorge (KY) to Hocking Hills (OH)
-* **Driving:** ~4 hours total (Lexington $\rightarrow$ Red River Gorge $\rightarrow$ Hocking Hills, OH)
+* **Driving:** ~4 hours total (Lexington → Red River Gorge → Hocking Hills, OH)
 * **Morning & Midday Adventure:** Head an hour east into **Red River Gorge Geological Area**. Tackle the **Auxier Ridge Trail** for sweeping sandstone canyon views and hike up to **Natural Bridge**.
 * **Mandatory Refuel:** Grab a post-trail pie at **Miguel's Pizza**, the legendary climbers' hangout in Slade.
 * **Evening:** Drive north (~3 hours) into southeastern Ohio near **Hocking Hills State Park** (stay near Logan or Athens for better Wi-Fi and dinner options).
 
 ### Day 6 (Thursday, PTO Day 3): Hocking Hills (OH) to New River Gorge (WV)
-* **Driving:** ~2 hours 45 minutes (Hocking Hills $\rightarrow$ Fayetteville, WV)
+* **Driving:** ~2 hours 45 minutes (Hocking Hills → Fayetteville, WV)
 * **Early Morning Trail Loop:** Hit **Hocking Hills State Park** right after sunrise to beat the foot traffic. Link **Old Man's Cave to Cedar Falls** (around 6 miles round-trip) for sandstone gorges, hemlock-lined trails, recessed caves, and waterfalls.
 * **Afternoon:** Make the scenic drive southeast into West Virginia and check into **Fayetteville**, your basecamp for New River Gorge National Park & Preserve.
 
@@ -76,7 +63,7 @@ On this route, your two best remote-work hubs are:
 * **5:00 PM, Golden Hour Hike:** Close the laptop and head out on the **Long Point Trail** (3.2 miles round-trip) for the best unobstructed sunset view of the New River Gorge Bridge.
 
 ### Day 8 (Saturday, Weekend): New River Gorge Morning, Ohiopyle (PA) & Arrival in Pittsburgh
-* **Driving:** ~4 hours total (Fayetteville $\rightarrow$ Ohiopyle State Park $\rightarrow$ Pittsburgh, PA)
+* **Driving:** ~4 hours total (Fayetteville → Ohiopyle State Park → Pittsburgh, PA)
 * **Morning:** Enjoy one last morning hike in the gorge or a run along the **Fayetteville Trail** or **Kaymoor Miners Trail** while the morning mist is still rising off the river.
 * **Afternoon Leg-Stretcher:** Drive north into Pennsylvania and stop at **Ohiopyle State Park** for a quick 3-to-5-mile run on the flat, crushed-limestone **Great Allegheny Passage (GAP)** trail or a walk down to Cucumber Falls.
 * **Evening:** Continue 1.5 hours into **Pittsburgh** and grab dinner in **Lawrenceville**.
@@ -96,8 +83,6 @@ Targeting **May or June 2027** hits a sweet spot across the entire 8-state corri
 1. **Long Daylight & Full Canopies:** Late spring and early summer give you 14+ hours of daylight, making it easy to fit in dawn-patrol runs before 9:00 AM calls and golden-hour hikes or pickleball sessions after 5:00 PM.
 2. **Appalachian Blooms & Swimming Holes:** Rhododendrons and mountain laurel bloom along the sandstone cliffs in Red River Gorge and New River Gorge, while the rivers at **Buffalo National River**, **Johnson's Shut-Ins**, and **Ohiopyle** are warm enough for a post-run dip.
 3. **Reliable Outdoor Pickleball:** By May and June, outdoor courts in Memphis, Bloomington, Fayetteville, and Pittsburgh are dry and lively with weekday open play.
-
-> **Scheduling Pro Tip:** Aiming for **May** (before peak mid-summer humidity sets in) keeps morning trail runs comfortable. If you anchor the trip around **Memorial Day (Monday, May 31, 2027)**, you can even shave a PTO day off the schedule.
 
 ---
 
