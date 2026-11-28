@@ -1,5 +1,5 @@
 ---
-title: OTel Integration: Elevate Your Observability Game
+title: "OTel Integration: Elevate Your Observability Game"
 tags: [AI, Blogs, Cookbooks]
 style: fill
 color: primary

@@ -1,9 +1,9 @@
 ---
 title: "Our Kauai Escape: November 6–14, 2027 (Workations, Trails & Island Music)"
-tags: [Travel, Hawaii, Kauai, Workation, Pickleball]
-style: fill
-color: primary
+tags: [travel, hawaii, kauai, workation, pickleball]
 description: "An 8-night Kauai plan built around 3 remote workdays, 6 days off, Waimea Canyon, the Kalalau Trail, and a North Shore music-heavy long weekend."
+color: success
+style: fill
 ---
 
 By November, the Pacific Northwest gray has fully settled in, which makes Kauai an easy call for our final standalone state on the 50-state list. November sits right in Hawaii’s shoulder season: daytime highs hover around 79–81°F, ocean temps stay near 78°F, summer crowds have thinned out, and Alaska Airlines runs two daily nonstops straight from Seattle to Lihu'e (LIH).
@@ -14,7 +14,7 @@ We’re splitting the trip between the sunnier South Shore (Poipu/Koloa) for our
 
 ---
 
-## Day 1 (Saturday, Nov 6 — Off): Flight In & South Shore Sunset
+## Day 1 (Saturday, Nov 6, Off): Flight In & South Shore Sunset
 
 ### The Flight
 Catch the midday **Alaska Airlines AS 258** nonstop from Seattle (around 11:25 AM) and land in Lihu'e (LIH) around 3:45 PM (~6 hr 20 min). Pick up the rental car, grab groceries and poke in Lihu'e, and make the 25-minute drive south to Poipu/Koloa.
@@ -24,7 +24,7 @@ Shake off the flight with a sunset walk along Poipu Beach (keep an eye out for m
 
 ---
 
-## Day 2 (Sunday, Nov 7 — Off): Waimea Canyon & Koke'e Trail Day
+## Day 2 (Sunday, Nov 7, Off): Waimea Canyon & Koke'e Trail Day
 
 ### Morning & Midday: "Grand Canyon of the Pacific"
 Drive about 55 minutes west up into **Waimea Canyon State Park** and **Koke'e State Park** before the midday clouds roll in.
@@ -36,7 +36,7 @@ Stop in Waimea or Hanapepe on the drive back down for shave ice and casual dinne
 
 ---
 
-## Day 3 (Monday, Nov 8 — Remote Workday #1): Work Early, Play Late
+## Day 3 (Monday, Nov 8, Remote Workday #1): Work Early, Play Late
 
 ### Morning to Early Afternoon (6:00 AM – 2:30 PM HST)
 Remote work block from our South Shore base while Seattle is on 8:00 AM – 4:30 PM PST.
@@ -46,7 +46,7 @@ Close the laptops and head straight to **Poipu Kai Tennis Club** (open 2:00 PM�
 
 ---
 
-## Day 4 (Tuesday, Nov 9 — Remote Workday #2): South Shore Courts & Beach
+## Day 4 (Tuesday, Nov 9, Remote Workday #2): South Shore Courts & Beach
 
 ### Morning to Early Afternoon (6:00 AM – 2:30 PM HST)
 Remote work block #2.
@@ -56,7 +56,7 @@ Head 15 minutes west to **Kalawai Park** in Kalaheo (open until 10:00 PM) or **A
 
 ---
 
-## Day 5 (Wednesday, Nov 10 — Remote Workday #3): Transfer to the North Shore & Live Music
+## Day 5 (Wednesday, Nov 10, Remote Workday #3): Transfer to the North Shore & Live Music
 
 ### Morning to Early Afternoon (6:00 AM – 2:30 PM HST)
 Final remote work block (flex/half-day if meetings are light).
@@ -69,7 +69,7 @@ Check into our North Shore stay, then head into Hanalei town for dinner, mai tai
 
 ---
 
-## Day 6 (Thursday, Nov 11 — Off, Veterans Day): Kalalau Trail Day
+## Day 6 (Thursday, Nov 11, Off, Veterans Day): Kalalau Trail Day
 
 ### Morning: Ha'ena State Park & Kalalau Trail
 The marquee trail day of the trip (~20-minute drive west from Hanalei). **Critical booking note:** Ha'ena State Park parking or shuttle permits must be reserved exactly 30 days in advance.
@@ -81,7 +81,7 @@ Rinse off at Hanalei Bay, grab food trucks or fresh fish in town, and keep the e
 
 ---
 
-## Day 7 (Friday, Nov 12 — Off): North Shore Ridge Run & Beach Chill
+## Day 7 (Friday, Nov 12, Off): North Shore Ridge Run & Beach Chill
 
 ### Morning: Okolehao Trail Run
 Get an early morning vertical workout on the **Okolehao Trail** (~4.5 miles RT, ~1,200 ft gain) right behind Hanalei for sweeping views over the taro fields and bay.
@@ -91,7 +91,7 @@ Spend the afternoon swimming or snorkeling at **Anini Beach** (usually calmer in
 
 ---
 
-## Day 8 (Saturday, Nov 13 — Off): Flex Adventure & Farewell Pickleball
+## Day 8 (Saturday, Nov 13, Off): Flex Adventure & Farewell Pickleball
 
 ### Daytime Options
 Keep Saturday open to pick based on weather and surf conditions:
@@ -102,7 +102,7 @@ Fit in one last pickleball session in Princeville or on the drive back toward Li
 
 ---
 
-## Day 9 (Sunday, Nov 14 — Off): Coastal Shakeout & Flight Home
+## Day 9 (Sunday, Nov 14, Off): Coastal Shakeout & Flight Home
 
 ### Morning
 Get in a final flat shakeout run along the **Ke Ala Hele Makalae** paved coastal path in Kapa'a, grab coffee and a last plate of poke, and head to Lihu'e Airport (LIH) (~15–20 minutes from Kapa'a, ~1 hr from Hanalei).

@@ -1,18 +1,19 @@
 ---
-layout: post
-title: "Northern Rockies in 3 States: A Work-Friendly Road Trip Through Glacier, Yellowstone, the Tetons, and the Sawtooths"
-date: 2026-11-28
-categories: [travel, road-trips]
+title: Northern Rockies in 3 States
 tags: [northern-rockies, montana, wyoming, idaho, road-trip, hiking, running, pickleball, remote-work]
+style: fill
+color: success
+description: A Work-Friendly Road Trip Through Glacier, Yellowstone, the Tetons, and the Sawtooths
 ---
 
-![Oxbow Bend outlook in Grand Teton National Park over the Snake River toward Mount Moran](https://commons.wikimedia.org/wiki/Special:FilePath/Oxbow_Bend_outlook_in_the_Grand_Teton_National_Park.jpg?width=1280)
-
-*Photo: ["Oxbow Bend outlook in the Grand Teton National Park"](https://commons.wikimedia.org/wiki/File:Oxbow_Bend_outlook_in_the_Grand_Teton_National_Park.jpg) by [Michael Gäbler](https://commons.wikimedia.org/wiki/User:Michael_G%C3%A4bler), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) via Wikimedia Commons.*
 
 If you only have **3 to 4 PTO days** to spare in a workweek, the Northern Rockies might sound too big to tackle in one go. Between Glacier National Park, Yellowstone, Grand Teton, and Idaho's Sawtooth Mountains, it is easy to assume you need two full weeks completely off the grid.
 
 With a little smart pacing, though, you can cover **3 states and 1,143 miles** of the best alpine scenery in North America in a single 9-day stretch, while still getting your trail runs, pickleball games, and focused remote workdays in. Here is our blueprint for **Trip 3 of 3: Northern Rockies with Joy**.
+
+![Oxbow Bend outlook in Grand Teton National Park over the Snake River toward Mount Moran](https://commons.wikimedia.org/wiki/Special:FilePath/Oxbow_Bend_outlook_in_the_Grand_Teton_National_Park.jpg?width=1280)
+
+*Photo: ["Oxbow Bend outlook in the Grand Teton National Park"](https://commons.wikimedia.org/wiki/File:Oxbow_Bend_outlook_in_the_Grand_Teton_National_Park.jpg) by [Michael Gäbler](https://commons.wikimedia.org/wiki/User:Michael_G%C3%A4bler), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) via Wikimedia Commons.*
 
 ## Trip Snapshot
 

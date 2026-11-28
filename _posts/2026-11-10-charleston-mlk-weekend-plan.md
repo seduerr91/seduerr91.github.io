@@ -1,9 +1,9 @@
 ---
 title: "Our Charleston MLK Weekend Plan: January 14–18, 2027"
-tags: [Travel, Charleston, Planning, Pickleball, Running]
+tags: [travel, charleston, planning, pickleball, running]
+description: "A four-day MLK weekend itinerary for Charleston with bridge runs, pickleball, a Congaree day trip, and live music—built for a winter escape from Seattle and Austin."
+color: success
 style: fill
-color: primary
-description: "A four-day MLK weekend itinerary for Charleston with bridge runs, pickleball, a Congaree day trip, and live music—built for a winter escape from Seattle."
 ---
 
 Planning a winter weekend escape from the Pacific Northwest is always a balancing act between flight logistics and decent weather. Mid-January in Charleston hits a sweet spot: you are completely outside hurricane season, hotel rates are in off-peak winter territory, the Lowcountry humidity and mosquitoes are gone, and Alaska Airlines runs a daily nonstop right from Seattle (AS 787).
@@ -65,7 +65,7 @@ Close out the weekend’s music lineup downtown at **Charleston Music Hall** (a 
 
 ---
 
-## Day 5 (Monday, Jan 18 — MLK Day): Final Run, Last Games & Flight Home
+## Day 5 (Monday, Jan 18 , MLK Day): Final Run, Last Games & Flight Home
 
 ### Morning: One Last Run & Coffee
 Squeeze in one final morning run along Waterfront Park and the Battery, grab coffee and breakfast downtown, and—if time allows before heading to the airport—fit in a quick farewell pickleball match at **PickleRage North Charleston** right near CHS.

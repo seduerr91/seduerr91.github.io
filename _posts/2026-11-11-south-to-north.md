@@ -1,24 +1,22 @@
 ---
-layout: post
-title: "South & Appalachia in 8 States: A Work-Friendly Road Trip for Hikers, Runners, and Pickleballers"
-date: 2026-11-28
-categories: [travel, road-trips]
+title: South & Appalachia in 8 States
 tags: [south, appalachia, road-trip, hiking, running, pickleball, remote-work]
+description: A Work-Friendly Road Trip for Hikers, Runners, and Pickleballers
+color: success
+style: fill
 ---
-
-![The New River Gorge Bridge surrounded by peak autumn foliage in West Virginia](https://commons.wikimedia.org/wiki/Special:FilePath/New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg?width=1280)
-*Photo: ["New River Bridge (New River Gorge National Park)"](https://commons.wikimedia.org/wiki/File:New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg) by [Andrew Parlette](https://www.flickr.com/people/aparlette/), licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons.*
 
 If you love trail running, sandstone gorges, and getting a few games of pickleball in on the road—but your calendar only lets you step away for **3 to 4 PTO days a week**—you don't have to settle for a short weekend loop. With a little strategic pacing, you can cover **8 states, 1,526 miles, and some of the best trails in the Ozarks and Appalachians** in a single 9-day stretch without blowing through your vacation balance.
 
 Here is our blueprint for **Trip 1 of 3: South & Appalachia with Edberg**, built to balance big trail days, court time, and reliable Wi-Fi for remote work.
 
----
+![The New River Gorge Bridge surrounded by peak autumn foliage in West Virginia](https://commons.wikimedia.org/wiki/Special:FilePath/New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg?width=1280)
+*Photo: ["New River Bridge (New River Gorge National Park)"](https://commons.wikimedia.org/wiki/File:New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg) by [Andrew Parlette](https://www.flickr.com/people/aparlette/), licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons.*
 
 ## Trip Snapshot
 
 * **States Covered (8):** Mississippi, Arkansas, Missouri, Indiana, Kentucky, Ohio, West Virginia, Pennsylvania
-* **Best Window:** Mid-to-late October (peak fall foliage and crisp running temps) or late April to mid-May
+* **Best Window:** May to June 2027 (lush green canopies, full rhododendron blooms in the Appalachians, long daylight hours, and great outdoor pickleball weather)
 * **Ideal Length:** 9 days (Saturday to Sunday)
 * **PTO Required:** **3 days** (working remotely Tuesday & Friday) or **4 days** (working remotely Tuesday only)
 * **Flights:** Fly into **Memphis (MEM)**, fly home from **Pittsburgh (PIT)**
@@ -56,7 +54,7 @@ On this route, your two best remote-work hubs are:
 
 ### Day 4 (Tuesday, Remote Work Day 1): Brown County Singletrack & Coffee-Shop Wi-Fi
 * **Driving:** ~2 hours 45 minutes (Bloomington $\rightarrow$ Lexington, KY, after work)
-* **6:30 AM, Dawn Patrol Run:** Drive 20 minutes east to **Brown County State Park** for a crisp morning trail run through rolling, wooded singletrack and peak fall foliage.
+* **6:30 AM, Dawn Patrol Run:** Drive 20 minutes east to **Brown County State Park** for a crisp morning trail run through rolling, wooded singletrack under full green canopy.
 * **9:00 AM – 4:30 PM, Work Block:** Set up camp in Bloomington at **Hopscotch Coffee** or **Soma Coffeehouse** (or your hotel/Airbnb) for a focused workday.
 * **5:00 PM, Pickleball & Evening Hop:** If you have energy left, drop in for free indoor open play at **The Warehouse** (open play runs 3:00–7:00 PM weekdays) before making the evening drive to **Lexington, KY** so you're positioned right outside the Red River Gorge for Wednesday morning.
 
@@ -77,9 +75,9 @@ On this route, your two best remote-work hubs are:
 * **9:00 AM – 4:30 PM, Work Block:** Work remotely from **Cathedral Cafe** (a converted historic church with stained glass, great breakfast, and solid Wi-Fi) or **Range Finder Coffee** on Court Street in downtown Fayetteville.
 * **5:00 PM, Golden Hour Hike:** Close the laptop and head out on the **Long Point Trail** (3.2 miles round-trip) for the best unobstructed sunset view of the New River Gorge Bridge.
 
-### Day 8 (Saturday, Weekend): Bridge Day, Ohiopyle (PA) & Arrival in Pittsburgh
+### Day 8 (Saturday, Weekend): New River Gorge Morning, Ohiopyle (PA) & Arrival in Pittsburgh
 * **Driving:** ~4 hours total (Fayetteville $\rightarrow$ Ohiopyle State Park $\rightarrow$ Pittsburgh, PA)
-* **Morning:** If you time this trip for mid-October, spend the morning soaking in **Bridge Day** (details below). Otherwise, enjoy one last morning hike in the gorge or a run along the Fayetteville Trail.
+* **Morning:** Enjoy one last morning hike in the gorge or a run along the **Fayetteville Trail** or **Kaymoor Miners Trail** while the morning mist is still rising off the river.
 * **Afternoon Leg-Stretcher:** Drive north into Pennsylvania and stop at **Ohiopyle State Park** for a quick 3-to-5-mile run on the flat, crushed-limestone **Great Allegheny Passage (GAP)** trail or a walk down to Cucumber Falls.
 * **Evening:** Continue 1.5 hours into **Pittsburgh** and grab dinner in **Lawrenceville**.
 
@@ -91,18 +89,15 @@ On this route, your two best remote-work hubs are:
 
 ---
 
-## Planning Around 2027 Festivals
+## May / June 2027 Timing & Trail Notes
 
-If you're eyeing **October 2027**, two iconic Appalachian/Midwest festivals sit right along this corridor:
+Targeting **May or June 2027** hits a sweet spot across the entire 8-state corridor:
 
-1. **Bridge Day (New River Gorge Bridge, Fayetteville, WV)**
-   * **Date:** Saturday, October 16, 2027 (9:00 AM – 3:00 PM)
-   * **Why Go:** Once a year, the 3,030-foot-long New River Gorge Bridge closes to vehicles so hundreds of BASE jumpers can leap 876 feet into the gorge below. Even better for runners: there's a **Bridge Day 5K** that lets you race across the bridge before the crowds roll in.
-2. **Circleville Pumpkin Show (Circleville, OH, ~30 min from Hocking Hills)**
-   * **Dates:** Wednesday, October 20 – Saturday, October 23, 2027 (10:00 AM – 10:00 PM daily)
-   * **Why Go:** Ohio's oldest agricultural festival—think giant weigh-in pumpkins, parades, and every pumpkin-flavored food stand imaginable right next to your Hocking Hills stop.
+1. **Long Daylight & Full Canopies:** Late spring and early summer give you 14+ hours of daylight, making it easy to fit in dawn-patrol runs before 9:00 AM calls and golden-hour hikes or pickleball sessions after 5:00 PM.
+2. **Appalachian Blooms & Swimming Holes:** Rhododendrons and mountain laurel bloom along the sandstone cliffs in Red River Gorge and New River Gorge, while the rivers at **Buffalo National River**, **Johnson's Shut-Ins**, and **Ohiopyle** are warm enough for a post-run dip.
+3. **Reliable Outdoor Pickleball:** By May and June, outdoor courts in Memphis, Bloomington, Fayetteville, and Pittsburgh are dry and lively with weekday open play.
 
-> **Scheduling Pro Tip:** On the standard **Memphis $\rightarrow$ Pittsburgh** route, you pass Hocking Hills *before* reaching West Virginia. That means targeting **October 9–17, 2027** lets you hit **Bridge Day** on Day 8 (Saturday, Oct 16) at peak foliage. If you want to hit **both** festivals on the exact same trip, simply **flip the route (fly into PIT, fly out of MEM)** from **October 15–23, 2027**—catching Bridge Day on Saturday, Oct 16, and rolling into Hocking Hills and the Circleville Pumpkin Show right as it opens on Wednesday, Oct 20!
+> **Scheduling Pro Tip:** Aiming for **May** (before peak mid-summer humidity sets in) keeps morning trail runs comfortable. If you anchor the trip around **Memorial Day (Monday, May 31, 2027)**, you can even shave a PTO day off the schedule.
 
 ---
 
