@@ -19,8 +19,8 @@ Here is the full 2027 lineup, including the carryover from New Year’s, a rough
 | **Iceland at New Year** *(carryover)* | Dec 26, 2026 – Jan 1, 2027 | 7 days | — | 0 | Jan 1 (New Year’s Day) | **0** *(in 2027)* |
 | **Charleston MLK Weekend** | Jan 14 – Jan 18, 2027 | 5 days | Jarret | 0–1 (Thu) | Jan 18 (MLK Day) | **1–2** |
 | **Guatemala & El Salvador** | Feb / Mar 2027 | 13 days | Colleagues | 2–3 (Mon, Thu, optional Mon) | 0 | **6–7** |
-| **South & Appalachia (8 States)** | May / Jun 2027 | 9 days | Edberg | 1–2 (Tue, optional Fri) | 0 | **3–4** |
-| **Great Plains to Albuquerque (7 States)** | Late May – Jun 2027 | 9 days | Ravi | 1–2 (Thu, optional Fri) | 0 | **3–4** |
+| **South & Appalachia (8 States)** | May / Jun 2027 | 9 days | Ravi | 1–2 (Tue, optional Fri) | 0 | **3–4** |
+| **Great Plains to Albuquerque (7 States)** | Late May – Jun 2027 | 9 days | Edberg | 1–2 (Thu, optional Fri) | 0 | **3–4** |
 | **Northern Rockies (3 States)** | Mid-Jul – Mid-Sep 2027 | 9 days | Joy | 1–2 (Tue, optional Thu) | 0 | **3–4** |
 | **Kauai Escape (50-State Finale)** | Nov 6 – Nov 14, 2027 | 9 days | Joy | 3 (Mon–Wed) | Nov 11 (Veterans Day) | **1** |
 | **2027 Total** | — | **61 trip days** | — | **8–13 remote days** | **3 holidays** | **17–22 PTO days** |
@@ -44,13 +44,13 @@ Here is the full 2027 lineup, including the carryover from New Year’s, a rough
 * **PTO Math:** **6–7 days.** Built around two weekends plus dedicated remote workdays in Antigua (Monday) and Ruta de las Flores (Thursday), with Monday Day 12 as a buffer/light work day.
 
 ### 4. South & Appalachia in 8 States (May / Jun 2027 — 9 Days)
-* **Who:** Edberg (Trip 1 of 3, `MEM → PIT`).
+* **Who:** Ravi (Trip 1 of 3, `MEM → PIT`).
 * **States:** Mississippi, Arkansas, Missouri, Indiana, Kentucky, Ohio, West Virginia, Pennsylvania (~1,526 miles).
 * **Focus:** Long daylight hours, green canopies, and warm-weather swimming holes across Buffalo National River, Johnson’s Shut-Ins, Brown County, Red River Gorge, Hocking Hills, New River Gorge, Ohiopyle, and Pittsburgh.
 * **PTO Math:** **3–4 days.** Monday, Wednesday, and Thursday off, with remote workdays anchored in Bloomington (Tuesday) and Fayetteville (Friday, or take Friday off for 4 PTO days). *(Tip: anchoring around Memorial Day on May 31 saves another PTO day.)*
 
 ### 5. Great Plains to Albuquerque in 7 States (Late May – Jun 2027 — 9 Days)
-* **Who:** Ravi (Trip 2 of 3, `MSP → ABQ`).
+* **Who:** Edberg (Trip 2 of 3, `MSP → ABQ`).
 * **States:** Minnesota, North Dakota, South Dakota, Nebraska, Kansas, Oklahoma, New Mexico (~2,025 miles).
 * **Focus:** Bison calving season and spring wildflowers in Theodore Roosevelt NP and Custer State Park, Badlands NP, Black Mesa, Santa Fe Railyard Market & Plaza concerts, and Albuquerque Summerfest.
 * **PTO Math:** **3–4 days.** Take Monday–Wednesday off while working remotely from Santa Fe (Thursday) and Albuquerque (Friday, or take Friday off for 4 PTO days). *(Tip: anchoring around Memorial Day on May 31 cuts it to 2–3 PTO days.)*

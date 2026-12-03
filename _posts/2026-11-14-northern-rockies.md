@@ -23,6 +23,7 @@ With a little smart pacing, though, you can cover **3 states and 1,143 miles** o
 * **PTO Required:** **3 days** (working remotely Tuesday and Thursday) or **4 days** (working remotely Tuesday only)
 * **Flights:** Fly into **Kalispell (FCA, Glacier Park International Airport)**, fly home from **Boise (BOI)**
 * **Total Driving:** ~1,143 miles (~20 hours 56 minutes total)
+* **Route Map:** [Open the Northern Rockies route in Google Maps](https://www.google.com/maps/dir/Glacier+Park+International+Airport,+4170+U.S.+2,+Kalispell,+MT,+United+States/Glacier+National+Park,+Montana,+United+States/Bozeman,+MT,+USA/Yellowstone+National+Park,+United+States/Grand+Teton+National+Park,+Wyoming,+United+States/Jackson,+WY,+USA/Stanley,+ID,+USA/Boise+Airport,+3201+West+Airport+Way+%231000,+Boise,+ID,+United+States/data=!4m50!4m49!1m5!1m1!19sChIJI-ln1YZEZlMR7YRr0bL31ew!2m2!1d-114.2520727!2d48.3067907!1m5!1m1!19sChIJVVVVVRWQaFMR7F3FFSK8Fq8!2m2!1d-113.77973159999999!2d48.756063!1m5!1m1!19sChIJE4i6T0xERVMRqmA792TQ9WM!2m2!1d-111.03725899999999!2d45.679311899999995!1m5!1m1!19sChIJVVVVVVXlUVMRu-GPNDD5qKw!2m2!1d-110.56124899999999!2d44.597918199999995!1m5!1m1!19sChIJqRtdyZ5RUlMRN6ORzI64oKU!2m2!1d-110.6817627!2d43.7904282!1m5!1m1!19sChIJS3_P_FgaU1MRXIM6scsBHD0!2m2!1d-110.76242819999999!2d43.4799291!1m5!1m1!19sChIJm2P9WVX2qFQRi5EK-6LEyLk!2m2!1d-114.9299884!2d44.216462299999996!1m5!1m1!19sChIJRxv4IfdXrlQRK74w5aXfzo4!2m2!1d-116.2174493!2d43.560949099999995!3e0)
 
 ## The 3 to 4 PTO Day "Workcation" Formula
 

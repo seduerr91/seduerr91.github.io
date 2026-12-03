@@ -7,7 +7,7 @@ style: fill
 ---
 
 
-Crossing the Great Plains into the American Southwest is one of the most underrated road trips in the country—badlands, bison herds, chalk spires, high-desert singletrack, and wide-open skies. The challenge? Covering **7 states and 2,025 miles** usually feels impossible when you work a demanding job and only want to take **3 to 4 PTO days per week**, right Ravi?
+Crossing the Great Plains into the American Southwest is one of the most underrated road trips in the country—badlands, bison herds, chalk spires, high-desert singletrack, and wide-open skies. The challenge? Covering **7 states and 2,025 miles** usually feels impossible when you work a demanding job and only want to take **3 to 4 PTO days per week**, right Edberg?
 
 ![Albuquerque International Balloon Fiesta](https://commons.wikimedia.org/wiki/Special:FilePath/Albuquerque_Balloon_Fiesta.jpg)
 
@@ -19,6 +19,7 @@ Crossing the Great Plains into the American Southwest is one of the most underra
 * **PTO Required:** **3 to 4 days** (or **2 to 3 days** if anchored around Memorial Day on May 31, 2027) with 1–2 remote workdays in Santa Fe / Albuquerque
 * **Flights:** Fly into **Minneapolis–Saint Paul (MSP)**, fly home from **Albuquerque (ABQ)**
 * **Total Driving:** ~2,025 miles (~31 hours 26 minutes, **$0 in tolls**)
+* **Route Map:** [Open the Great Plains to Albuquerque route in Google Maps](https://www.google.com/maps/dir/Minneapolis-Saint+Paul+International+Airport,+4300+Glumack+Drive,+Saint+Paul,+MN,+United+States/Theodore+Roosevelt+National+Park,+North+Dakota,+United+States/Badlands+National+Park,+South+Dakota,+United+States/Custer+State+Park,+South+Dakota,+United+States/Scotts+Bluff+National+Monument,+190276+Old+Oregon+Trail,+Gering,+NE,+United+States/Monument+Rocks,+Oakley,+KS,+United+States/Black+Mesa+State+Park,+Oklahoma+325,+Kenton,+OK,+United+States/Santa+Fe,+NM,+USA/Albuquerque+International+Sunport,+2200+Sunport+Boulevard,+Albuquerque,+NM,+United+States/data=!4m56!4m55!1m5!1m1!19sChIJB2rAhSov9ocRkTV4eHzT0ys!2m2!1d-93.2144354!2d44.885059299999995!1m5!1m1!19sChIJk_529_7nJVMRq8ScuXcuYZU!2m2!1d-103.4627031!2d46.9508897!1m5!1m1!19sChIJIyAFGAyHfocR8Hfm2jFeaGk!2m2!1d-102.33969119999999!2d43.8553804!1m5!1m1!19sChIJgYU-SjAwfYcRN3x3lPVXoxg!2m2!1d-103.4133335!2d43.732517699999995!1m5!1m1!19sChIJSblxvpJQZYcRTUzXWfzbCws!2m2!1d-103.7072063!2d41.8343571!1m5!1m1!19sChIJ19JV4EN9CocRqXGtCxBqDo8!2m2!1d-100.7641158!2d38.7954826!1m5!1m1!19sChIJG10GKh2ZD4cRbDkcwnbT5m0!2m2!1d-102.8832487!2d36.8419367!1m5!1m1!19sChIJqVKY50NQGIcRQN-I_XMjkIw!2m2!1d-105.9381944!2d35.689430699999996!1m5!1m1!19sChIJD4986cMLIocRvC24j-l4RHM!2m2!1d-106.60979959999999!2d35.0405314!3e0)
 
 ## The Workcation Strategy Across the Plains
 
@@ -66,7 +67,7 @@ The Great Plains corridor has long stretches of wide-open prairie where cell ser
 * **Driving:** Minimal (local drives only)
 * **6:30 AM, Dawn Patrol Run:** Hit the **Dale Ball Trails**, a rolling network of high-desert singletrack right in the Sangre de Cristo foothills just minutes from downtown.
 * **9:00 AM – 4:30 PM, Work Block:** Set up your remote office at **Iconik Coffee Roasters** (the Lena Street roastery has great industrial space and food) or **Sky Coffee** in the Railyard District.
-* **5:00 PM, Pickleball:** Close the laptop and head to **Fort Marcy Park** (12 dedicated outdoor courts with permanent nets) for golden-hour games with Ravi.
+* **5:00 PM, Pickleball:** Close the laptop and head to **Fort Marcy Park** (12 dedicated outdoor courts with permanent nets) for golden-hour games with Edberg.
 
 ### Day 7 (Friday, Remote Work Day 2 *or* PTO Day 4): Santa Fe to Albuquerque (NM)
 
