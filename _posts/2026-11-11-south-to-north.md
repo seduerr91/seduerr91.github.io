@@ -13,13 +13,13 @@ Because I have **Friday, March 26, 2027** off, the entire trip runs from **Thurs
 ![The New River Gorge Bridge surrounded by peak autumn foliage in West Virginia](https://commons.wikimedia.org/wiki/Special:FilePath/New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg?width=1280)
 *Photo: ["New River Bridge (New River Gorge National Park)"](https://commons.wikimedia.org/wiki/File:New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg) by [Andrew Parlette](https://www.flickr.com/people/aparlette/), licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons.*
 
-**Full route:** Memphis (MEM) to Pittsburgh (PIT), 1,021 miles and about 17 hours of driving ($18.20 in tolls). [Open the 8-State Solo Route in Google Maps](https://www.google.com/maps/dir/Frederick+W.+Smith+International+Airport,+2491+Winchester+Road,+Memphis,+TN,+United+States/Southaven,+MS,+USA/West+Memphis,+AR,+USA/Sikeston,+MO,+USA/Falls+of+the+Ohio+State+Park,+201+West+Riverside+Drive,+Clarksville,+IN,+United+States/Red+River+Gorge+Geological+Area,+Stanton,+KY,+United+States/Ironton,+OH,+USA/New+River+Gorge+National+Park+%26+Preserve,+West+Virginia,+United+States/Pittsburgh+International+Airport,+1000+Airport+Boulevard,+Pittsburgh,+PA,+United+States/data=!4m56!4m55!1m5!1m1!19sChIJDXp3L-iHf4gRggkUgivmcz4!2m2!1d-89.976618699999989!2d35.0443357!1m5!1m1!19sChIJYTU2lN-Jf4gRvXyskLSkkWo!2m2!1d-90.0022958!2d34.9918587!1m5!1m1!19sChIJv0dnQOBw1YcRVGSXE5EvCu8!2m2!1d-90.184786199999991!2d35.1465418!1m5!1m1!19sChIJvyNJT1xGeIgRYCJGCCq0Sz4!2m2!1d-89.5878579!2d36.876719!1m5!1m1!19sChIJodY4H4VyaYgRR99CtQ03INg!2m2!1d-85.763506499999991!2d38.277132!1m5!1m1!19sChIJq9eJdZd4Q4gRTl0zDw0Np1U!2m2!1d-83.62793889999999!2d37.813894!1m5!1m1!19sChIJOeGMF3FwRogRI5W1zDXiz9o!2m2!1d-82.6835064!2d38.536618399999995!1m5!1m1!19sChIJ9bKCveaVTogRBg6SCGan2xw!2m2!1d-81.0531025!2d37.8707083!1m5!1m1!19sChIJN1vNTsNcNIgRWT-NFA0nEsg!2m2!1d-80.2372942!2d40.4928544!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default).
+**Full route:** Memphis (MEM) to Pittsburgh (PIT), ~1,020 miles and about 17 hours of driving ($18.20 in tolls). [Open the 8-State Solo Route in Google Maps](https://www.google.com/maps/dir/Frederick+W.+Smith+International+Airport,+2491+Winchester+Road,+Memphis,+TN,+United+States/Southaven,+MS,+USA/West+Memphis,+AR,+USA/Sikeston,+MO,+USA/Falls+of+the+Ohio+State+Park,+201+West+Riverside+Drive,+Clarksville,+IN,+United+States/Red+River+Gorge+Geological+Area,+Stanton,+KY,+United+States/Chesapeake,+OH,+USA/New+River+Gorge+National+Park+%26+Preserve,+West+Virginia,+United+States/Pittsburgh+International+Airport,+1000+Airport+Boulevard,+Pittsburgh,+PA,+United+States/).
 
 ## Why This Solo Layout Works
 
 A short solo workcation lives or dies on pacing and dependable city bases.
 
-First, all the long driving happens on days off and stays cleanly eastbound with zero backtracking. Friday's 6-hour interstate push knocks out four states right away, Saturday runs ~4 hours from Louisville through Red River Gorge and Ironton, OH to Huntington, WV, and Sunday splits a light 5.25 hours around a morning trail run in New River Gorge so I roll into Pittsburgh by mid-afternoon.
+First, all the long driving happens on days off and stays cleanly eastbound with zero backtracking. Friday's 6-hour interstate push knocks out four states right away, Saturday runs ~4 hours from Louisville through Red River Gorge straight along I-64 into Huntington, WV (with a 2-minute bridge hop into Chesapeake, OH), and Sunday splits a light 5.25 hours around a morning trail run in New River Gorge so I roll into Pittsburgh by mid-afternoon.
 
 Second, the only remote workday happens in Pittsburgh. I wake up Monday already in the city with zero road-trip driving left, dependable Wi-Fi, great food, and indoor pickleball minutes away.
 
@@ -31,7 +31,7 @@ Finally, arriving in Pittsburgh on Sunday afternoon completely avoids getting st
 | --- | --- | --- | --- |
 | Thu, Mar 25 | Travel | Fly SEA to MEM (overnight, 1-stop) | Land Friday morning, pick up rental car |
 | Fri, Mar 26 | Day Off | MEM to MS, AR, MO, IN / Louisville (~6 hrs) | Knock out 4 states on the interstate, stop at Falls of the Ohio State Park, sleep in Louisville |
-| Sat, Mar 27 | Weekend | Louisville to Red River Gorge (KY) to Ironton (OH) to Huntington (WV) (~4 hrs) | Trail run Auxier Ridge or Natural Bridge, quick hop into Ohio, sleep in Huntington |
+| Sat, Mar 27 | Weekend | Louisville to Red River Gorge (KY) to Huntington (WV) / Chesapeake (OH) (~4 hrs) | Trail run Auxier Ridge or Natural Bridge, quick drive across the bridge into Ohio, sleep in Huntington |
 | Sun, Mar 28 | Weekend (Easter) | Huntington (WV) to New River Gorge (WV) to Pittsburgh (PA) (~5.25 hrs, split) | Morning trail run on Endless Wall and/or Long Point, arrive in Pittsburgh mid-afternoon |
 | Mon, Mar 29 | Work + Fly Home | Pittsburgh to PIT (~30 min) | Full remote workday in Pittsburgh, midday pickleball or riverfront run, evening flight home |
 
@@ -49,13 +49,13 @@ Putting the interstate push on Friday makes the rest of the trip easy. From MEM,
 
 Across the Ohio River from Louisville sits **Falls of the Ohio State Park** in Clarksville, Indiana. It checks off Indiana and gives me a clean stretch break along the riverfront after six hours of driving. From there, I cross into **Louisville** for dinner and an early night to recover from the red-eye.
 
-### Day 2 (Saturday, March 27, Weekend): Red River Gorge, Ohio Hop & Huntington
+### Day 2 (Saturday, March 27, Weekend): Red River Gorge, Chesapeake Hop & Huntington
 
-* **Driving:** ~4 hours total (Louisville -> Red River Gorge, KY -> Ironton, OH -> Huntington, WV)
+* **Driving:** ~4 hours total (Louisville -> Red River Gorge, KY -> Huntington, WV / Chesapeake, OH)
 
 Saturday is the first big trail day. From Louisville, it is just under two hours east into **Red River Gorge Geological Area**. My main running targets are **Auxier Ridge**, a narrow sandstone spine with wide canyon views, and **Natural Bridge**. If timing lines up after the run, **Miguel's Pizza** in Slade is the classic refuel stop.
 
-In the afternoon, I keep heading east instead of backtracking. A quick 5-minute bridge hop across the Ohio River into **Ironton, OH** checks off Ohio, and 20 minutes farther east puts me in **Huntington, WV** for the night. As a college town (home to Marshall University), Huntington has plenty of hotels, dinner options, and grocery stores to grab Sunday morning breakfast and trail snacks before Easter Sunday.
+In the afternoon, I stay on I-64 straight east into **Huntington, WV** instead of backtracking. Right from downtown Huntington, a 2-minute drive across the Robert C. Byrd Bridge into **Chesapeake, OH** checks off Ohio cleanly (the bridge has no pedestrian sidewalk, so it is a quick car hop rather than a walk). As a college town (home to Marshall University), Huntington has plenty of hotels, dinner options, and grocery stores to grab Sunday morning breakfast and trail snacks before Easter Sunday.
 
 ### Day 3 (Sunday, March 28, Easter Sunday): New River Gorge & Drive to Pittsburgh
 
