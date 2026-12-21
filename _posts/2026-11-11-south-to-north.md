@@ -19,7 +19,7 @@ Because I have **Friday, March 26, 2027** off, the entire trip runs from **Thurs
 
 A short solo workcation lives or dies on pacing and dependable city bases.
 
-First, all the long driving happens on days off. Friday's 6-hour interstate push knocks out four states right away, Saturday is a light 3-hour day around Red River Gorge, and Sunday splits its 7 hours neatly around a midday trail run in New River Gorge so I roll into Pittsburgh by late afternoon.
+First, all the long driving happens on days off and stays cleanly eastbound with zero backtracking. Friday's 6-hour interstate push knocks out four states right away, Saturday runs ~4 hours from Louisville through Red River Gorge and Ironton, OH to Huntington, WV, and Sunday splits a light 5.25 hours around a morning trail run in New River Gorge so I roll into Pittsburgh by mid-afternoon.
 
 Second, the only remote workday happens in Pittsburgh. I wake up Monday already in the city with zero road-trip driving left, dependable Wi-Fi, great food, and indoor pickleball minutes away.
 
@@ -31,8 +31,8 @@ Finally, arriving in Pittsburgh on Sunday afternoon completely avoids getting st
 | --- | --- | --- | --- |
 | Thu, Mar 25 | Travel | Fly SEA to MEM (overnight, 1-stop) | Land Friday morning, pick up rental car |
 | Fri, Mar 26 | Day Off | MEM to MS, AR, MO, IN / Louisville (~6 hrs) | Knock out 4 states on the interstate, stop at Falls of the Ohio State Park, sleep in Louisville |
-| Sat, Mar 27 | Weekend | Louisville to Red River Gorge (KY) to Lexington (~3 hrs) | Trail run Auxier Ridge or Natural Bridge, base in Lexington, evening open play at PKL Lex |
-| Sun, Mar 28 | Weekend (Easter) | Lexington to Ironton (OH) to New River Gorge (WV) to Pittsburgh (PA) (~7 hrs, split) | Bridge hop into Ohio, midday run on Endless Wall and/or Long Point, arrive in Pittsburgh late afternoon |
+| Sat, Mar 27 | Weekend | Louisville to Red River Gorge (KY) to Ironton (OH) to Huntington (WV) (~4 hrs) | Trail run Auxier Ridge or Natural Bridge, quick hop into Ohio, sleep in Huntington |
+| Sun, Mar 28 | Weekend (Easter) | Huntington (WV) to New River Gorge (WV) to Pittsburgh (PA) (~5.25 hrs, split) | Morning trail run on Endless Wall and/or Long Point, arrive in Pittsburgh mid-afternoon |
 | Mon, Mar 29 | Work + Fly Home | Pittsburgh to PIT (~30 min) | Full remote workday in Pittsburgh, midday pickleball or riverfront run, evening flight home |
 
 ## Day-by-Day Itinerary
@@ -49,23 +49,23 @@ Putting the interstate push on Friday makes the rest of the trip easy. From MEM,
 
 Across the Ohio River from Louisville sits **Falls of the Ohio State Park** in Clarksville, Indiana. It checks off Indiana and gives me a clean stretch break along the riverfront after six hours of driving. From there, I cross into **Louisville** for dinner and an early night to recover from the red-eye.
 
-### Day 2 (Saturday, March 27, Weekend): Red River Gorge & Lexington Pickleball
+### Day 2 (Saturday, March 27, Weekend): Red River Gorge, Ohio Hop & Huntington
 
-* **Driving:** ~3 hours total (Louisville -> Red River Gorge, KY -> Lexington)
+* **Driving:** ~4 hours total (Louisville -> Red River Gorge, KY -> Ironton, OH -> Huntington, WV)
 
-Saturday is the first big trail day. From Louisville, it is an easy morning drive east into **Red River Gorge Geological Area**. My main running targets are **Auxier Ridge**, a narrow sandstone spine with wide canyon views, and **Natural Bridge**. If timing lines up after the run, **Miguel's Pizza** in Slade is the classic refuel stop.
+Saturday is the first big trail day. From Louisville, it is just under two hours east into **Red River Gorge Geological Area**. My main running targets are **Auxier Ridge**, a narrow sandstone spine with wide canyon views, and **Natural Bridge**. If timing lines up after the run, **Miguel's Pizza** in Slade is the classic refuel stop.
 
-In the afternoon, I drive an hour back west to sleep in **Lexington**. That sets up two things for Saturday night: indoor open play at **PKL Lex** (9 indoor courts, walk-ins welcome, open until midnight) or **Pickleball Paddock**, plus a quick grocery stop for Sunday morning breakfast and trail snacks before Easter Sunday.
+In the afternoon, I keep heading east instead of backtracking. A quick 5-minute bridge hop across the Ohio River into **Ironton, OH** checks off Ohio, and 20 minutes farther east puts me in **Huntington, WV** for the night. As a college town (home to Marshall University), Huntington has plenty of hotels, dinner options, and grocery stores to grab Sunday morning breakfast and trail snacks before Easter Sunday.
 
-### Day 3 (Sunday, March 28, Easter Sunday): Quick Ohio Hop, New River Gorge & Drive to Pittsburgh
+### Day 3 (Sunday, March 28, Easter Sunday): New River Gorge & Drive to Pittsburgh
 
-* **Driving:** ~7 hours total, split into two 3.5-hour legs (Lexington -> Ironton, OH -> New River Gorge, WV -> Pittsburgh, PA)
+* **Driving:** ~5.25 hours total, split around the trail run (Huntington, WV -> New River Gorge, WV -> Pittsburgh, PA)
 
-Leaving Lexington around 7:30 AM puts me eastbound on I-64 with a 5-minute bridge hop across the Ohio River into **Ironton, OH** to check off Ohio along the way. By roughly 11:00 AM, I am at **New River Gorge National Park & Preserve** near Fayetteville.
+Starting from Huntington makes Sunday effortless. Leaving around 8:00 AM puts me at **New River Gorge National Park & Preserve** near Fayetteville by roughly 9:45 AM.
 
-Breaking up the drive with a midday trail block keeps the day feeling light. Both signature runs here are short and punchy: the **Endless Wall Trail** (3.2-mile rim loop with Diamond Point) and the **Long Point Trail** (3.2 miles round-trip to the best view of the New River Gorge Bridge). Running one takes under an hour, and linking both takes around 1.5 to 2 hours including the short drive between trailheads.
+Both signature runs here are short and punchy: the **Endless Wall Trail** (3.2-mile rim loop with Diamond Point) and the **Long Point Trail** (3.2 miles round-trip to the best view of the New River Gorge Bridge). Running one takes under an hour, and linking both takes around 1.5 to 2 hours including the short drive between trailheads.
 
-By 1:30 PM, I am back in the car heading 3.5 hours north on US-19 and I-79 into **Pittsburgh**. That puts me in the city by late afternoon with plenty of daylight left and normal dinner options in the **Strip District** or **Lawrenceville** on Easter evening.
+By midday, I am back in the car heading 3.5 hours north on US-19 and I-79 into **Pittsburgh**. That gets me into town by mid-afternoon with plenty of daylight left for dinner in the **Strip District** or **Lawrenceville** on Easter evening (or even a late-afternoon indoor pickleball session if the legs still have juice).
 
 ### Day 4 (Monday, March 29, Remote Workday + Fly Home): Work, Pickleball & Flight from PIT
 
@@ -79,15 +79,15 @@ After wrapping up work, I head 30 minutes west to PIT for a **Monday evening 1-s
 
 Running this route in late March comes with a few practical details to plan around.
 
-**Easter Sunday (March 28):** National parks and trailheads stay wide open and are usually quieter, which is great for running New River Gorge. Small-town cafes and restaurants along the drive through West Virginia may close or run short hours, so grabbing breakfast and trail food in Lexington on Saturday night keeps Sunday smooth until dinner in Pittsburgh.
+**Easter Sunday (March 28):** National parks and trailheads stay wide open and are usually quieter, which is great for running New River Gorge. Small-town cafes and restaurants along the drive through West Virginia may close or run short hours, so grabbing breakfast and trail food in Huntington on Saturday night keeps Sunday smooth until dinner in Pittsburgh.
 
 **Late March trail conditions:** Expect crisp running weather (highs in the mid-50s F, lows in the 30s F with chilly mornings) and very few crowds. Early spring rain and thaw leave trails in both gorges muddy and slick, so grippy trail shoes and a light rain shell are essential. The upside is bare trees, which open up wider views of the sandstone arches and gorge walls than you get in summer.
 
-**Indoor pickleball:** Counting on indoor open play at **PKL Lex**, **Pickleball Paddock**, and **The Pickleball Warehouse** takes late-March weather completely out of the equation.
+**Indoor pickleball:** Counting on indoor open play at **The Pickleball Warehouse** in Pittsburgh takes late-March weather completely out of the equation.
 
 ## Packing Checklist for Late March
 
 * **Work kit:** Laptop, charger, phone tethering backup (or portable hotspot), noise-canceling headphones, and a car power inverter.
 * **Trail kit:** Grippy trail shoes for muddy sandstone, light rain shell, warm layers and light gloves for 30s F mornings, hydration vest, and a dry bag for muddy shoes.
 * **Court kit:** Paddle, pickleballs, and clean indoor court shoes kept separate from trail runners.
-* **Sunday food backup:** Small collapsible cooler or tote for Saturday night's Lexington grocery run so Sunday's breakfast and post-run snacks are covered.
+* **Sunday food backup:** Small collapsible cooler or tote for Saturday night's Huntington grocery run so Sunday's breakfast and post-run snacks are covered.
