@@ -1,14 +1,14 @@
 ---
 title: South & Appalachia in 8 States
 tags: [south, appalachia, road-trip, hiking, running, pickleball, remote-work, travel]
-description: A 5-Day Solo Workcation for Trail Running and Pickleball from Memphis to Pittsburgh
+description: A 4-Day Solo Workcation for Trail Running and Pickleball from Memphis to Pittsburgh
 color: success
 style: fill
 ---
 
-This is my 5-day solo workcation from Memphis to Pittsburgh: **8 states, 1,021 miles, and 17 hours of total driving** ($18.20 in tolls), built around two of the best trail-running gorges in the eastern US (Red River Gorge in Kentucky and New River Gorge in West Virginia) plus reliable indoor pickleball along the way.
+This is my 4-day solo workcation from Memphis to Pittsburgh: **8 states, 1,021 miles, and 17 hours of total driving** ($18.20 in tolls), built around two of the best trail-running gorges in the eastern US (Red River Gorge in Kentucky and New River Gorge in West Virginia) plus reliable indoor pickleball along the way.
 
-Because I have **Friday, March 26, 2027** off, the entire trip runs from **Thursday night, March 25 through Tuesday, March 30, 2027** without burning a single PTO day.
+Because I have **Friday, March 26, 2027** off, the entire trip runs from **Thursday night, March 25 through Monday evening, March 29, 2027** without burning a single PTO day.
 
 ![The New River Gorge Bridge surrounded by peak autumn foliage in West Virginia](https://commons.wikimedia.org/wiki/Special:FilePath/New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg?width=1280)
 *Photo: ["New River Bridge (New River Gorge National Park)"](https://commons.wikimedia.org/wiki/File:New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg) by [Andrew Parlette](https://www.flickr.com/people/aparlette/), licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons.*
@@ -17,24 +17,23 @@ Because I have **Friday, March 26, 2027** off, the entire trip runs from **Thurs
 
 ## Why This Solo Layout Works
 
-A solo workcation lives or dies on two things: keeping driving fatigue low and working from places with dependable internet.
+A short solo workcation lives or dies on pacing and dependable city bases.
 
-First, driving legs stay short after Day 1. Once Friday's 6-hour interstate push is done, I never drive more than 3.5 hours in a single day. That keeps daylight and energy focused on trail running instead of highway miles.
+First, all the long driving happens on days off. Friday's 6-hour interstate push knocks out four states right away, Saturday is a light 3-hour day around Red River Gorge, and Sunday splits its 7 hours neatly around a midday trail run in New River Gorge so I roll into Pittsburgh by late afternoon.
 
-Second, both remote workdays happen in reliable bases. I spend the weekend running both gorges and work Monday and Tuesday from Fayetteville, Charleston, and Pittsburgh, where Wi-Fi, food, and indoor pickleball are easy to count on.
+Second, the only remote workday happens in Pittsburgh. I wake up Monday already in the city with zero road-trip driving left, dependable Wi-Fi, great food, and indoor pickleball minutes away.
 
-Finally, the calendar fits cleanly. With Friday, March 26 off, I can knock out the longest drive on day one, save Saturday and Sunday for trails, and finish the trip with zero PTO burned.
+Finally, arriving in Pittsburgh on Sunday afternoon completely avoids getting stuck in a small mountain town on Easter Sunday night when rural restaurants close early, and keeping the whole trip to four days saves a hotel night and a rental car day with zero PTO used.
 
-## 5-Day Schedule at a Glance (March 25 to 30, 2027)
+## 4-Day Schedule at a Glance (March 25 to 29, 2027)
 
 | Date | Work / Off | Route & Driving | Plan |
 | --- | --- | --- | --- |
 | Thu, Mar 25 | Travel | Fly SEA to MEM (overnight, 1-stop) | Land Friday morning, pick up rental car |
 | Fri, Mar 26 | Day Off | MEM to MS, AR, MO, IN / Louisville (~6 hrs) | Knock out 4 states on the interstate, stop at Falls of the Ohio State Park, sleep in Louisville |
 | Sat, Mar 27 | Weekend | Louisville to Red River Gorge (KY) to Lexington (~3 hrs) | Trail run Auxier Ridge or Natural Bridge, base in Lexington, evening open play at PKL Lex |
-| Sun, Mar 28 | Weekend (Easter) | Lexington to Ironton (OH) to New River Gorge (WV) (~3.5 hrs) | Quick bridge hop into Ohio, afternoon trail run on Endless Wall or Long Point Trail |
-| Mon, Mar 29 | Work | Fayetteville (WV) to Pittsburgh (PA) (~3.5 hrs) | Work from Fayetteville or Charleston, drive north up I-79 after the last meeting |
-| Tue, Mar 30 | Work + Fly Home | Pittsburgh to PIT (~30 min) | Work in Pittsburgh, drop into The Pickleball Warehouse or riverfront run, evening flight home (or 8:00 AM nonstop) |
+| Sun, Mar 28 | Weekend (Easter) | Lexington to Ironton (OH) to New River Gorge (WV) to Pittsburgh (PA) (~7 hrs, split) | Bridge hop into Ohio, midday run on Endless Wall and/or Long Point, arrive in Pittsburgh late afternoon |
+| Mon, Mar 29 | Work + Fly Home | Pittsburgh to PIT (~30 min) | Full remote workday in Pittsburgh, midday pickleball or riverfront run, evening flight home |
 
 ## Day-by-Day Itinerary
 
@@ -46,7 +45,7 @@ Seattle (SEA) to Memphis (MEM) requires a 1-stop flight, so taking a Thursday ov
 
 * **Driving:** ~6 hours total (MEM -> Southaven, MS -> West Memphis, AR -> Sikeston, MO -> Clarksville, IN / Louisville)
 
-Putting the one long driving leg on Friday makes the rest of the trip easy. From MEM, I dip south into **Southaven, MS**, cross the river into **West Memphis, AR**, and head north on I-55 through **Sikeston, MO** before cutting east toward Louisville.
+Putting the interstate push on Friday makes the rest of the trip easy. From MEM, I dip south into **Southaven, MS**, cross the river into **West Memphis, AR**, and head north on I-55 through **Sikeston, MO** before cutting east toward Louisville.
 
 Across the Ohio River from Louisville sits **Falls of the Ohio State Park** in Clarksville, Indiana. It checks off Indiana and gives me a clean stretch break along the riverfront after six hours of driving. From there, I cross into **Louisville** for dinner and an early night to recover from the red-eye.
 
@@ -56,36 +55,31 @@ Across the Ohio River from Louisville sits **Falls of the Ohio State Park** in C
 
 Saturday is the first big trail day. From Louisville, it is an easy morning drive east into **Red River Gorge Geological Area**. My main running targets are **Auxier Ridge**, a narrow sandstone spine with wide canyon views, and **Natural Bridge**. If timing lines up after the run, **Miguel's Pizza** in Slade is the classic refuel stop.
 
-In the afternoon, I drive an hour back west to sleep in **Lexington**. That sets up two things for Saturday night: indoor open play at **PKL Lex** (9 indoor courts, walk-ins welcome, open until midnight) or **Pickleball Paddock**, plus a grocery stop for Sunday since the next day is Easter.
+In the afternoon, I drive an hour back west to sleep in **Lexington**. That sets up two things for Saturday night: indoor open play at **PKL Lex** (9 indoor courts, walk-ins welcome, open until midnight) or **Pickleball Paddock**, plus a quick grocery stop for Sunday morning breakfast and trail snacks before Easter Sunday.
 
-### Day 3 (Sunday, March 28, Easter Sunday): Quick Ohio Hop & New River Gorge
+### Day 3 (Sunday, March 28, Easter Sunday): Quick Ohio Hop, New River Gorge & Drive to Pittsburgh
 
-* **Driving:** ~3.5 hours total (Lexington -> Ironton, OH -> Fayetteville, WV)
+* **Driving:** ~7 hours total, split into two 3.5-hour legs (Lexington -> Ironton, OH -> New River Gorge, WV -> Pittsburgh, PA)
 
-Sunday morning I head east on I-64 toward West Virginia, taking a 5-minute bridge hop across the Ohio River into **Ironton, OH** to check off Ohio along the way.
+Leaving Lexington around 7:30 AM puts me eastbound on I-64 with a 5-minute bridge hop across the Ohio River into **Ironton, OH** to check off Ohio along the way. By roughly 11:00 AM, I am at **New River Gorge National Park & Preserve** near Fayetteville.
 
-From there, I continue to **Fayetteville, WV**, right above **New River Gorge National Park & Preserve**. The afternoon is dedicated to running the **Endless Wall Trail** (3.2-mile rim loop with Diamond Point) or the **Long Point Trail** (3.2 miles round-trip to the best view of the New River Gorge Bridge), or linking both if the legs feel good.
+Breaking up the drive with a midday trail block keeps the day feeling light. Both signature runs here are short and punchy: the **Endless Wall Trail** (3.2-mile rim loop with Diamond Point) and the **Long Point Trail** (3.2 miles round-trip to the best view of the New River Gorge Bridge). Running one takes under an hour, and linking both takes around 1.5 to 2 hours including the short drive between trailheads.
 
-### Day 4 (Monday, March 29, Remote Workday): Work from West Virginia, Drive to Pittsburgh
+By 1:30 PM, I am back in the car heading 3.5 hours north on US-19 and I-79 into **Pittsburgh**. That puts me in the city by late afternoon with plenty of daylight left and normal dinner options in the **Strip District** or **Lawrenceville** on Easter evening.
 
-* **Driving:** ~3.5 hours after work (Fayetteville, WV -> Pittsburgh, PA)
-
-Monday is a normal remote workday. I can work from **Fayetteville** (hotel/Airbnb, **Cathedral Cafe**, or **Range Finder Coffee** on Court Street) or drive an hour to **Charleston, WV** for a larger city setup. After my last meeting, I make the 3.5-hour drive north up I-79 into **Pittsburgh** for dinner in the **Strip District** or **Lawrenceville**.
-
-### Day 5 (Tuesday, March 30, Remote Workday + Fly Home): Two Clean Ways to Finish
+### Day 4 (Monday, March 29, Remote Workday + Fly Home): Work, Pickleball & Flight from PIT
 
 * **Driving:** ~30 minutes to PIT Airport
 
-Tuesday gives me two clean ways to fly back to Seattle from PIT:
+Waking up already in Pittsburgh makes Monday completely stress-free. I put in a full remote workday from the hotel or a local coffee shop, then break up the day with a midday session at **The Pickleball Warehouse** ($12 all-day drop-in, 19 leveled indoor courts) or a flat riverfront run along the **Three Rivers Heritage Trail** toward Point State Park.
 
-1. **Full 5-day finish (Tuesday evening 1-stop):** Work from Pittsburgh, fit in a midday session at **The Pickleball Warehouse** ($12 all-day drop-in, 19 leveled indoor courts) or a riverfront run along the **Three Rivers Heritage Trail**, then catch an evening 1-stop flight to Seattle.
-2. **Early nonstop finish (Tuesday 8:00 AM nonstop, Alaska Airlines AS 394):** Sleep near PIT Monday night, take the daily 8:00 AM EST nonstop that lands in Seattle around 10:40 AM PST, and work the rest of Tuesday from home.
+After wrapping up work, I head 30 minutes west to PIT for a **Monday evening 1-stop flight** back to Seattle. *(Optional fallback: if I want to skip a connection, the daily Alaska Airlines nonstop `AS 394` leaves PIT at 8:00 AM EST and lands in Seattle around 10:40 AM PST, which just means sleeping near PIT Monday night and working the rest of Tuesday from home.)*
 
 ## Planning Around Easter & Late March Conditions
 
-Running this route in late March comes with two specific details to plan around.
+Running this route in late March comes with a few practical details to plan around.
 
-**Easter Sunday (March 28):** National parks and trails stay wide open and are usually quieter, which is great for running New River Gorge. The catch is that small-town restaurants and cafes in Fayetteville (and some spots in Lexington) may close or run short hours. Buying groceries and trail food in Lexington on Saturday night keeps me from hunting for dinner in rural West Virginia on Easter.
+**Easter Sunday (March 28):** National parks and trailheads stay wide open and are usually quieter, which is great for running New River Gorge. Small-town cafes and restaurants along the drive through West Virginia may close or run short hours, so grabbing breakfast and trail food in Lexington on Saturday night keeps Sunday smooth until dinner in Pittsburgh.
 
 **Late March trail conditions:** Expect crisp running weather (highs in the mid-50s F, lows in the 30s F with chilly mornings) and very few crowds. Early spring rain and thaw leave trails in both gorges muddy and slick, so grippy trail shoes and a light rain shell are essential. The upside is bare trees, which open up wider views of the sandstone arches and gorge walls than you get in summer.
 
@@ -96,4 +90,4 @@ Running this route in late March comes with two specific details to plan around.
 * **Work kit:** Laptop, charger, phone tethering backup (or portable hotspot), noise-canceling headphones, and a car power inverter.
 * **Trail kit:** Grippy trail shoes for muddy sandstone, light rain shell, warm layers and light gloves for 30s F mornings, hydration vest, and a dry bag for muddy shoes.
 * **Court kit:** Paddle, pickleballs, and clean indoor court shoes kept separate from trail runners.
-* **Easter food backup:** Small collapsible cooler or tote for Saturday night's Lexington grocery run.
+* **Sunday food backup:** Small collapsible cooler or tote for Saturday night's Lexington grocery run so Sunday's breakfast and post-run snacks are covered.
