@@ -6,24 +6,24 @@ color: success
 style: fill
 ---
 
-Originally, I planned this Memphis to Pittsburgh route as a 9-day, 1,572-mile road trip with company. Once it turned into a solo trip, spending 28.5 hours behind the wheel across the Ozarks and southern Ohio stopped making sense. Trimming the Ozarks loop and Hocking Hills drops the route to **1,021 miles and 17 hours of total driving** ($18.20 in tolls). It cuts over 11 hours of solo windshield time, still hits all **8 states**, and keeps the two best trail-running parks on the corridor: Red River Gorge in Kentucky and New River Gorge in West Virginia.
+This is my 5-day solo workcation from Memphis to Pittsburgh: **8 states, 1,021 miles, and 17 hours of total driving** ($18.20 in tolls), built around two of the best trail-running gorges in the eastern US (Red River Gorge in Kentucky and New River Gorge in West Virginia) plus reliable indoor pickleball along the way.
 
-Even better, I already have **Friday, March 26, 2027** off. Anchoring the trip around that day lets me run the entire 5-day solo workcation from **Thursday night, March 25 through Tuesday, March 30, 2027** without burning a single PTO day.
+Because I have **Friday, March 26, 2027** off, the entire trip runs from **Thursday night, March 25 through Tuesday, March 30, 2027** without burning a single PTO day.
 
 ![The New River Gorge Bridge surrounded by peak autumn foliage in West Virginia](https://commons.wikimedia.org/wiki/Special:FilePath/New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg?width=1280)
 *Photo: ["New River Bridge (New River Gorge National Park)"](https://commons.wikimedia.org/wiki/File:New_River_Bridge_(New_River_Gorge_National_Park)_-_Flickr_-_aparlette.jpg) by [Andrew Parlette](https://www.flickr.com/people/aparlette/), licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) via Wikimedia Commons.*
 
-**Full route:** Memphis (MEM) to Pittsburgh (PIT), 1,021 miles and about 17 hours of driving ($18.20 in tolls). [Open the Trimmed 8-State Solo Route in Google Maps](https://www.google.com/maps/dir/Frederick+W.+Smith+International+Airport,+2491+Winchester+Road,+Memphis,+TN,+United+States/Southaven,+MS,+USA/West+Memphis,+AR,+USA/Sikeston,+MO,+USA/Falls+of+the+Ohio+State+Park,+201+West+Riverside+Drive,+Clarksville,+IN,+United+States/Red+River+Gorge+Geological+Area,+Stanton,+KY,+United+States/Ironton,+OH,+USA/New+River+Gorge+National+Park+%26+Preserve,+West+Virginia,+United+States/Pittsburgh+International+Airport,+1000+Airport+Boulevard,+Pittsburgh,+PA,+United+States/data=!4m56!4m55!1m5!1m1!19sChIJDXp3L-iHf4gRggkUgivmcz4!2m2!1d-89.976618699999989!2d35.0443357!1m5!1m1!19sChIJYTU2lN-Jf4gRvXyskLSkkWo!2m2!1d-90.0022958!2d34.9918587!1m5!1m1!19sChIJv0dnQOBw1YcRVGSXE5EvCu8!2m2!1d-90.184786199999991!2d35.1465418!1m5!1m1!19sChIJvyNJT1xGeIgRYCJGCCq0Sz4!2m2!1d-89.5878579!2d36.876719!1m5!1m1!19sChIJodY4H4VyaYgRR99CtQ03INg!2m2!1d-85.763506499999991!2d38.277132!1m5!1m1!19sChIJq9eJdZd4Q4gRTl0zDw0Np1U!2m2!1d-83.62793889999999!2d37.813894!1m5!1m1!19sChIJOeGMF3FwRogRI5W1zDXiz9o!2m2!1d-82.6835064!2d38.536618399999995!1m5!1m1!19sChIJ9bKCveaVTogRBg6SCGan2xw!2m2!1d-81.0531025!2d37.8707083!1m5!1m1!19sChIJN1vNTsNcNIgRWT-NFA0nEsg!2m2!1d-80.2372942!2d40.4928544!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default).
+**Full route:** Memphis (MEM) to Pittsburgh (PIT), 1,021 miles and about 17 hours of driving ($18.20 in tolls). [Open the 8-State Solo Route in Google Maps](https://www.google.com/maps/dir/Frederick+W.+Smith+International+Airport,+2491+Winchester+Road,+Memphis,+TN,+United+States/Southaven,+MS,+USA/West+Memphis,+AR,+USA/Sikeston,+MO,+USA/Falls+of+the+Ohio+State+Park,+201+West+Riverside+Drive,+Clarksville,+IN,+United+States/Red+River+Gorge+Geological+Area,+Stanton,+KY,+United+States/Ironton,+OH,+USA/New+River+Gorge+National+Park+%26+Preserve,+West+Virginia,+United+States/Pittsburgh+International+Airport,+1000+Airport+Boulevard,+Pittsburgh,+PA,+United+States/data=!4m56!4m55!1m5!1m1!19sChIJDXp3L-iHf4gRggkUgivmcz4!2m2!1d-89.976618699999989!2d35.0443357!1m5!1m1!19sChIJYTU2lN-Jf4gRvXyskLSkkWo!2m2!1d-90.0022958!2d34.9918587!1m5!1m1!19sChIJv0dnQOBw1YcRVGSXE5EvCu8!2m2!1d-90.184786199999991!2d35.1465418!1m5!1m1!19sChIJvyNJT1xGeIgRYCJGCCq0Sz4!2m2!1d-89.5878579!2d36.876719!1m5!1m1!19sChIJodY4H4VyaYgRR99CtQ03INg!2m2!1d-85.763506499999991!2d38.277132!1m5!1m1!19sChIJq9eJdZd4Q4gRTl0zDw0Np1U!2m2!1d-83.62793889999999!2d37.813894!1m5!1m1!19sChIJOeGMF3FwRogRI5W1zDXiz9o!2m2!1d-82.6835064!2d38.536618399999995!1m5!1m1!19sChIJ9bKCveaVTogRBg6SCGan2xw!2m2!1d-81.0531025!2d37.8707083!1m5!1m1!19sChIJN1vNTsNcNIgRWT-NFA0nEsg!2m2!1d-80.2372942!2d40.4928544!3e0?entry=gemini&utm_source=gemini&utm_campaign=gem-default).
 
-## Why This Trimmed Solo Version Works Better
+## Why This Solo Layout Works
 
-Cutting 550 miles out of the original plan solves the two biggest pain points of a solo workcation: driving fatigue and shaky internet.
+A solo workcation lives or dies on two things: keeping driving fatigue low and working from places with dependable internet.
 
 First, driving legs stay short after Day 1. Once Friday's 6-hour interstate push is done, I never drive more than 3.5 hours in a single day. That keeps daylight and energy focused on trail running instead of highway miles.
 
-Second, remote workdays happen in reliable bases. Instead of taking calls from rural cabins in the Ozarks or eastern Kentucky, I spend the weekend in both gorges and work Monday and Tuesday from Fayetteville, Charleston, and Pittsburgh, where Wi-Fi, food, and indoor pickleball are dependable.
+Second, both remote workdays happen in reliable bases. I spend the weekend running both gorges and work Monday and Tuesday from Fayetteville, Charleston, and Pittsburgh, where Wi-Fi, food, and indoor pickleball are easy to count on.
 
-Finally, the calendar fits cleanly. With Friday, March 26 off, the whole trip takes zero PTO days (or just 1 PTO day on a normal week, with the option to stretch to 6 days by adding a Monday workday in Lexington).
+Finally, the calendar fits cleanly. With Friday, March 26 off, I can knock out the longest drive on day one, save Saturday and Sunday for trails, and finish the trip with zero PTO burned.
 
 ## 5-Day Schedule at a Glance (March 25 to 30, 2027)
 
@@ -62,7 +62,7 @@ In the afternoon, I drive an hour back west to sleep in **Lexington**. That sets
 
 * **Driving:** ~3.5 hours total (Lexington -> Ironton, OH -> Fayetteville, WV)
 
-Sunday morning I head east on I-64 toward West Virginia, taking a 5-minute bridge hop across the Ohio River into **Ironton, OH** to check off Ohio without detouring north to Hocking Hills.
+Sunday morning I head east on I-64 toward West Virginia, taking a 5-minute bridge hop across the Ohio River into **Ironton, OH** to check off Ohio along the way.
 
 From there, I continue to **Fayetteville, WV**, right above **New River Gorge National Park & Preserve**. The afternoon is dedicated to running the **Endless Wall Trail** (3.2-mile rim loop with Diamond Point) or the **Long Point Trail** (3.2 miles round-trip to the best view of the New River Gorge Bridge), or linking both if the legs feel good.
 
@@ -76,14 +76,14 @@ Monday is a normal remote workday. I can work from **Fayetteville** (hotel/Airbn
 
 * **Driving:** ~30 minutes to PIT Airport
 
-Flying out Tuesday beats rushing a 4-day Monday night return (which would mean working Monday morning in West Virginia, driving 3.5 hours to Pittsburgh in the afternoon, and catching a late 1-stop flight). Staying through Tuesday adds real breathing room without burning extra PTO, and PIT gives me two clean ways home:
+Tuesday gives me two clean ways to fly back to Seattle from PIT:
 
 1. **Full 5-day finish (Tuesday evening 1-stop):** Work from Pittsburgh, fit in a midday session at **The Pickleball Warehouse** ($12 all-day drop-in, 19 leveled indoor courts) or a riverfront run along the **Three Rivers Heritage Trail**, then catch an evening 1-stop flight to Seattle.
-2. **Early nonstop finish (Tuesday 8:00 AM nonstop, Alaska Airlines AS 394):** Sleep near PIT Monday night, take the daily 8:00 AM EST nonstop that lands in Seattle around 10:40 AM PST, and work the rest of Tuesday from home (4 full days on the road).
+2. **Early nonstop finish (Tuesday 8:00 AM nonstop, Alaska Airlines AS 394):** Sleep near PIT Monday night, take the daily 8:00 AM EST nonstop that lands in Seattle around 10:40 AM PST, and work the rest of Tuesday from home.
 
 ## Planning Around Easter & Late March Conditions
 
-Running this route in late March instead of May or June comes with two specific details to plan around.
+Running this route in late March comes with two specific details to plan around.
 
 **Easter Sunday (March 28):** National parks and trails stay wide open and are usually quieter, which is great for running New River Gorge. The catch is that small-town restaurants and cafes in Fayetteville (and some spots in Lexington) may close or run short hours. Buying groceries and trail food in Lexington on Saturday night keeps me from hunting for dinner in rural West Virginia on Easter.
 
